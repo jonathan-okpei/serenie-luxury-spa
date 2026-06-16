@@ -12,12 +12,35 @@ import spa6 from "@/assets/spa6.jpg.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Serenié Wellness & Spa — Luxury Spa in Victoria Island, Lagos" },
+      { title: "Serenié Wellness & Spa — Luxury Spa, Victoria Island" },
       { name: "description", content: "A luxury wellness retreat in Victoria Island, Lagos. Massages, facials, body rituals & couple packages. Where calm meets luxury." },
-      { property: "og:title", content: "Serenié Wellness & Spa" },
+      { property: "og:title", content: "Serenié — Luxury Wellness & Spa in Victoria Island" },
       { property: "og:description", content: "Luxury spa in Victoria Island, Lagos. Where calm meets luxury." },
+      { property: "og:url", content: "https://serenie-luxury-spa.lovable.app/" },
       { property: "og:image", content: background.url },
       { name: "twitter:image", content: background.url },
+    ],
+    links: [{ rel: "canonical", href: "https://serenie-luxury-spa.lovable.app/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "HealthAndBeautyBusiness",
+          name: "Serenié Wellness & Spa",
+          image: background.url,
+          telephone: "+234 803 555 2198",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "No. 18 Akin Adesola Street",
+            addressLocality: "Victoria Island",
+            addressRegion: "Lagos",
+            addressCountry: "NG",
+          },
+          url: "https://serenie-luxury-spa.lovable.app/",
+          priceRange: "₦₦₦",
+        }),
+      },
     ],
   }),
   component: Index,

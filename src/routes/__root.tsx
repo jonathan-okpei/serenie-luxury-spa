@@ -81,10 +81,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "Luxury wellness retreat in Victoria Island, Lagos. World-class massages, facials and spa rituals at Serenié Wellness & Spa." },
       { name: "author", content: "Serenié Wellness & Spa" },
       { property: "og:title", content: "Serenié Wellness & Spa — Where Calm Meets Luxury" },
-      { property: "og:description", content: "Luxury wellness retreat in Victoria Island, Lagos. World-class massages, facials and spa rituals." },
+      { property: "og:description", content: "Luxury wellness retreat in Victoria Island, Lagos. World-class massages, facials and spa rituals at Serenié Wellness & Spa." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Serenié Wellness & Spa — Where Calm Meets Luxury" },
+      { name: "twitter:description", content: "Luxury wellness retreat in Victoria Island, Lagos. World-class massages, facials and spa rituals at Serenié Wellness & Spa." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/DHsPdc06u9ezOzE4jE9L9Wsty2E3/social-images/social-1781570630022-spa1.webp" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/DHsPdc06u9ezOzE4jE9L9Wsty2E3/social-images/social-1781570630022-spa1.webp" },
     ],
     links: [
       {
